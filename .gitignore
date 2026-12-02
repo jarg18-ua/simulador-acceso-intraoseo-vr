@@ -23,3 +23,8 @@ prueba_apk/
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# --- Archivos locales que no se publican ---
+quiestnativaversihacerlo.txt
+Empaquetar.bat
+Empaquetar_en_UE.bat
