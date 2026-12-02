@@ -1,0 +1,66 @@
+SIMULADOR DE ACCESO INTRAOSEO - PRUEBA CON HTC VIVE FOCUS
+=========================================================
+
+ANTES DE EMPEZAR (en el ordenador del trabajo)
+1. Abre VIVE Business Streaming (o VIVE Hub, segun el modelo) en el PC y en las gafas, y conectalas.
+2. Abre SteamVR y comprueba que detecta las gafas y los dos mandos.
+3. SteamVR > Ajustes > Avanzado (mostrar) > Desarrollador > "Runtime OpenXR actual":
+   si no pone SteamVR, pulsa "Establecer SteamVR como runtime OpenXR".
+
+ARRANCAR
+- 1_Iniciar_VR.bat ............ calidad normal.
+- 2_Iniciar_VR_ligero.bat ..... si va a tirones o marea.
+- 3_Iniciar_sin_gafas.bat ..... para comprobar en pantalla, sin gafas.
+Para salir: menu de pausa > salir, o Alt+F4 en la ventana del PC.
+
+CONTROLES (resumen; la guia completa paso a paso esta en GUIA_CONTROLES_VR.txt)
+- Laser + GATILLO ............. pulsar botones de menus y del monitor.
+- GRIP (mantener) ............. agarrar objetos; soltar el grip = soltar el objeto.
+- Joystick DERECHO adelante ... teletransporte (apunta al suelo y suelta).
+- Joystick DERECHO izq/der .... subir/bajar la altura de la vista.
+- Joystick IZQUIERDO adel/atras movimiento suave hacia donde miras.
+- Joystick IZQUIERDO izq/der .. giro por pasos.
+- A / X (con el taladro) ...... montar/quitar la aguja apuntando con la punta.
+- GATILLO (taladro) ........... fijar el taladro en el punto y perforar (soltar en el "pop").
+- A / X mantenido (jeringa) ... aspirar.  GATILLO mantenido (jeringa) ... inyectar.
+- Clic de joystick ............ rayos X.
+- Y / B / boton Menu .......... pausa.
+- Girar la muneca izquierda ... panel de objetivos.
+
+PERFORACION MANUAL (nueva, solo VR) - se elige en el menu principal: ASISTIDA / MANUAL
+- Con el taladro en la mano, GATILLO en el punto verde: el taladro queda guiado en el eje.
+- Manten el GATILLO y EMPUJA la mano hacia la pierna: la aguja avanza lo que empujas.
+- Al tocar hueso se para (vibra). Suelta y vuelve a pulsar el gatillo y sigue empujando:
+  la cortical va lenta. Al notar el POP, deja de empujar y SUELTA el gatillo.
+- Si sigues empujando tras el pop, te pasas y cuenta como fallo.
+- Al soltar el gatillo tras el pop, la aguja se queda y el taladro vuelve a tu mano.
+- Si sueltas el grip a mitad, el taladro se queda en el hueso; vuelve a cogerlo y sigue.
+
+SI LOS MANDOS NO RESPONDEN BIEN
+- SteamVR > Ajustes > Controladores > Gestionar asignaciones del mando > vrprueba:
+  elige la asignacion de "Oculus Touch" (A/X y el clic de joystick solo estan
+  asignados para ese perfil).
+- Si el joystick izquierdo no mueve, usa teletransporte o camina: se puede hacer todo asi.
+- Anota que boton no funciona (agarrar, gatillo, A/X, joystick, menu).
+
+QUE COMPROBAR (apunta resultado y observaciones)
+[ ] Menu principal con el laser
+[ ] Recorrido completo en la sala, modo practica
+[ ] Recorrido completo en la ambulancia, modo practica
+[ ] Examen completo (equivocate a proposito: aguja, angulo y un paso saltado)
+[ ] Teletransporte, movimiento suave, giro y ajuste de altura (tambien dentro de la ambulancia)
+[ ] Montar y quitar la aguja (A / X) y tamano real del taladro en la mano
+[ ] Conectar fijador, alargadera (cogerla por el centro) y jeringa
+[ ] Vibracion de los mandos al perforar
+[ ] Perforacion MANUAL en la sala y en la ambulancia (practica y examen): empuje, hueso, pop, vibracion
+[ ] Perforacion ASISTIDA sigue igual que antes
+[ ] Volumenes general, ambiente y efectos
+[ ] Vista de rayos X (pulsar joystick)
+[ ] FPS: SteamVR > menu de la ventana > Mostrar tiempo de fotogramas (anota media y si hay picos)
+[ ] Mareo o incomodidad
+
+REGISTROS
+- Historial de intentos: vrprueba\Saved\HistorialIntentos.json (dentro de esta carpeta;
+  si no esta ahi, en %LOCALAPPDATA%\vrprueba\Saved).
+- Si algo falla o se cierra: copia la carpeta vrprueba\Saved\Logs y traela.
+Haz capturas y algun video: sirven para la memoria.

@@ -1,0 +1,22 @@
+# Archivos binarios de Unreal y recursos: se guardan tal cual (sin Git LFS,
+# para que cualquiera pueda clonar el repositorio publico sin limites de descarga).
+*.uasset binary
+*.umap binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.tga binary
+*.exr binary
+*.hdr binary
+*.psd binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
+*.mp4 binary
+*.fbx binary
+*.obj binary
+*.glb binary
+*.blend binary
+*.zip binary
+*.pdf binary
+*.bat text eol=crlf

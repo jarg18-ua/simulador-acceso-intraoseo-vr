@@ -1,0 +1,147 @@
+﻿GUÍA DE USO EN VR – SIMULADOR DE ACCESO INTRAÓSEO (HTC VIVE FOCUS)
+=====================================================================
+
+1. ANTES DE EMPEZAR Y MAPA DE BOTONES
+-------------------------------------
+Todo se maneja con cinco controles: GRIP para agarrar, GATILLO para actuar,
+A/X para la aguja y la aspiración, JOYSTICKS para moverte y Y/B para pausar.
+
+1. Conecta las gafas con VIVE Business Streaming y abre SteamVR; comprueba que
+   detecta las gafas y los dos mandos.
+2. Abre 1_Iniciar_VR.bat (o 2_Iniciar_VR_ligero.bat si va a tirones).
+3. Ponte de pie en el centro de tu zona libre. El simulador te coloca solo a la
+   altura del suelo; no hace falta calibrar.
+4. Si te ves demasiado alto o bajo, ajusta la altura con el joystick derecho a
+   izquierda/derecha (derecha sube, izquierda baja).
+
+CONTROL                          QUÉ HACE                                        DÓNDE SE USA
+Gatillo (índice)                 Pulsar botones con el láser; elegir zona;       Menús y pasos 1, 5, 6 y 13
+                                 colocar el taladro; perforar (mantener);
+                                 inyectar (mantener)
+Grip (botón lateral)             Agarrar mientras lo mantienes; soltar = dejar   Gasa, taladro, tapón, fijador,
+                                                                                 apósito, alargadera, jeringa
+A (derecho) / X (izquierdo)      Montar o quitar la aguja; aspirar (mantener)    Pasos 4 y 12
+Y / B / botón Menú               Abrir y cerrar la pausa                         Siempre
+Joystick derecho adelante        Teletransporte (arco, soltar para ir)           Moverse
+Joystick derecho izq./der.       Ajuste de altura                                Si la altura no es cómoda
+Joystick izquierdo adel./atrás   Movimiento suave hacia donde miras (0,7 m/s)    Acercarse poco a poco
+Joystick izquierdo izq./der.     Giro por pasos                                  Girarte sin moverte
+Clic de joystick                 Rayos X de la pierna o el brazo                 Pasos 5 y 6
+
+A/X depende del mando: usa el del mando que sujeta el taladro (A si está en la
+derecha, X si está en la izquierda).
+
+
+2. MECÁNICAS GENERALES
+----------------------
+Menú y botones con láser
+  1. De cada mando sale un láser. Apúntalo al botón; se resalta.
+  2. Pulsa el GATILLO para elegirlo.
+  3. Elige escenario (QUIRÓFANO o SAMUR = ambulancia) y luego MODO PRÁCTICA o
+     MODO EXAMEN. También hay CONTROLES, HISTORIAL, SONIDO y SALIR.
+
+Agarrar y soltar
+  1. Acerca la mano al objeto hasta tocarlo (10 cm o menos).
+  2. MANTÉN el GRIP: el objeto sigue en tu mano mientras lo mantengas.
+  3. Suelta el grip para dejarlo. Si no es el sitio correcto, vuelve solo a la mesa.
+  4. La alargadera se puede coger por cualquier parte del tubo.
+
+Moverse
+  - Caminar de verdad dentro de tu zona libre.
+  - Teletransporte: joystick DERECHO adelante, apunta al suelo y suelta. Si el
+    destino sale rojo o no aparece, no es válido (camilla, mesa). Alcance: unos
+    1,9 m en el quirófano y 1,5 m en la ambulancia.
+  - Movimiento suave: joystick IZQUIERDO adelante/atrás; avanzas hacia donde
+    miras a unos 0,7 m/s y te paras al llegar a una pared o mueble.
+  - Giro: joystick IZQUIERDO a izquierda/derecha, por pasos.
+  - Si metes la cabeza en una pared, la vista se funde a negro.
+
+Guía de pasos
+  - El monitor muestra el paso actual, el caso clínico y un consejo.
+  - Gira la muñeca izquierda hacia ti para ver el panel de objetivos.
+
+Pausa: Y, B o botón Menú. Se elige con láser + gatillo (continuar, reiniciar, salir).
+Rayos X: clic de un joystick para activarlos o quitarlos.
+
+
+3. PROCEDIMIENTO PASO A PASO (13 OBJETIVOS)
+-------------------------------------------
+1. ELEGIR ZONA: láser al botón de la zona (pierna = tibia, brazo = húmero) + GATILLO.
+
+2. DESINFECTAR: coge la gasa con GRIP (mantener) y frótala sobre la zona marcada
+   hasta el 100 %.
+
+3. TIRAR LA GASA: sin soltar el grip, llévala encima de la papelera y suelta.
+
+4. MONTAR LA AGUJA:
+   a) Lee el caso clínico en el monitor (edad, peso, tejido).
+   b) Coge el taladro con GRIP y mantenlo.
+   c) Apunta con la punta del taladro a una de las agujas de la mesa.
+   d) Pulsa A (derecho) o X (izquierdo).
+   Rosa 15 mm: 3–39 kg. Azul 25 mm: 3 kg o más. Amarilla 45 mm: 40 kg o más con
+   mucho tejido, o húmero. Si te equivocas, pulsa A/X otra vez para quitarla
+   (la incorrecta cuenta como fallo).
+
+5. COLOCAR EL TALADRO: lleva la punta al marcador verde, pon el taladro
+   perpendicular al hueso y pulsa el GATILLO. El taladro queda fijo y se suelta
+   de tu mano.
+
+6. PERFORAR:
+   a) Mantén el GATILLO: se para solo al tocar el hueso. Comprueba la marca
+      negra de 5 mm por encima de la piel.
+   b) Suelta y vuelve a MANTENER el gatillo para atravesar la cortical.
+   c) Al notar el "pop" (vibración + sonido), SUELTA enseguida. Si sigues, te pasas.
+
+7. QUITAR EL TALADRO: cógelo con GRIP y suéltalo; vuelve solo a la mesa.
+
+8. DESENROSCAR EL TAPÓN: con el taladro ya en la mesa, coge el tapón de la aguja
+   con GRIP; se desenrosca solo.
+
+9. FIJADOR AL SOPORTE: lleva el fijador al agujero rojo del soporte; cuando salga
+   el círculo verde, suelta el grip.
+
+10. APÓSITO: cógelo con GRIP y acércalo al extremo de la aguja; se coloca solo.
+
+11. ALARGADERA: cógela con GRIP (por cualquier parte) y acerca su extremo al tapón
+    central del apósito; se conecta sola.
+
+12. JERINGA Y ASPIRAR: acerca la punta de la jeringa al extremo libre de la
+    alargadera (se conecta sola). Después apunta a la jeringa y MANTÉN A/X unos
+    2 segundos: entra sangre.
+
+13. INYECTAR: apunta a la jeringa y MANTÉN el GATILLO unos 4 segundos. Aparece la
+    pantalla de resultados (tiempo, fallos, valoración); con láser + gatillo
+    puedes repetir o volver al menú.
+
+
+4. QUÉ CUENTA COMO FALLO Y CONSEJOS
+-----------------------------------
+Fallos:
+  - Montar una aguja que no corresponde al caso.
+  - Intentar desenroscar el tapón con el taladro todavía montado.
+  - Colocar el taladro lejos del punto verde o con ángulo incorrecto.
+  - Seguir perforando después del "pop".
+  - Inyectar sin haber aspirado.
+Pulsar A/X sin apuntar a ninguna aguja NO es fallo: solo sale un aviso.
+
+Consejos:
+  - Mantén el grip mientras sostengas algo.
+  - En niños el "pop" llega antes y el margen para soltar es corto (~0,5 s).
+  - Si no ves bien el punto, acércate o agáchate en vez de estirar el brazo.
+  - Usa los rayos X para comprobar la profundidad.
+  - El modo examen tiene menos ayudas: practica antes en modo práctica.
+  - En la ambulancia el teletransporte es más corto y no deja subir a la camilla.
+
+
+5. SI UN BOTÓN NO RESPONDE EN LAS VIVE FOCUS
+--------------------------------------------
+A/X (aguja, aspirar) y el clic de joystick (rayos X) solo están asignados al
+perfil de mandos Oculus Touch. Si no hacen nada:
+  1. Con el juego abierto, abre el panel de SteamVR en el PC.
+  2. Ajustes > Controladores > Gestionar asignaciones de controles
+     (Manage Controller Bindings).
+  3. Elige la aplicación vrprueba.
+  4. Selecciona la asignación de Oculus Touch y confirma.
+  5. Vuelve al juego y prueba otra vez A/X y el clic del joystick.
+Si aún falla: revisa batería de los mandos, recentra la vista con el botón de
+sistema y, si el joystick izquierdo no mueve, usa teletransporte o camina.
